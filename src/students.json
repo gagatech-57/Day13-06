@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "GuNaseKaR",
+    "class": "B.Sc CS III"
+  },
+    {
+    "id": 21,
+    "name": "LuNa",
+    "class": "B.Sc CS III"
+  },
+  {
+    "id": 2,
+    "name": "Priya",
+    "class": "B.Sc CS II"
+  },
+  {
+    "id": 3,
+    "name": "Rahul",
+    "class": "BCA I"
+  },
+  {
+    "id": 4,
+    "name": "Divya",
+    "class": "B.Sc IT III"
+  },
+  {
+    "id": 5,
+    "name": "Karthik",
+    "class": "BCA II"
+  },
+  {
+    "id": 6,
+    "name": "Anitha",
+    "class": "B.Sc CS I"
+  },
+  {
+    "id": 9,
+    "name": "Sanjay",
+    "class": "B.Sc CS II"
+  },
+  {
+    "id": 10,
+    "name": "Nandhini",
+    "class": "B.Sc IT I"
+  },
+  {
+    "id": 11,
+    "name": "Ajith",
+    "class": "BCA II"
+  },
+  {
+    "id": 12,
+    "name": "Meena",
+    "class": "B.Sc CS III"
+  },
+  {
+    "id": 13,
+    "name": "Lokesh",
+    "class": "BCA I"
+  },
+  {
+    "id": 14,
+    "name": "Harini",
+    "class": "B.Sc IT III"
+  },
+  {
+    "id": 15,
+    "name": "Prakash",
+    "class": "B.Sc CS I"
+  },
+  {
+    "id": 16,
+    "name": "Deepika",
+    "class": "BCA III"
+  },
+  {
+    "id": 17,
+    "name": "Manoj",
+    "class": "B.Sc IT II"
+  },
+  {
+    "id": 18,
+    "name": "Swathi",
+    "class": "B.Sc CS II"
+  },
+  {
+    "id": 19,
+    "name": "Ramesh",
+    "class": "BCA I"
+  },
+  {
+    "id": 20,
+    "name": "Pooja",
+    "class": "B.Sc IT I"
+  }
+]

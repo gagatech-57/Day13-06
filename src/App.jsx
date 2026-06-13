@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import "./App.css";
+import studentsData from "./students.json";
 
 function App() {
-  const [students, setStudents] = useState([]);
+  const [students, setStudents] = useState(studentsData);
   const [showPopup, setShowPopup] = useState(false);
   const [name, setName] = useState("");
   const [studentClass, setStudentClass] = useState("");
